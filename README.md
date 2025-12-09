@@ -1,6 +1,6 @@
 #  Cloud Computing & Big Data RESTful API: NL-to-SQL System
 
-![System Architecture](./Diagrama.png)
+![System Architecture](./assets/Diagrama.png)
 > *Modular architecture orchestrating Google Cloud Dataproc and Gemini for semantic data analysis.*
 
 ##  Overview
